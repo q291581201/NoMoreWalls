@@ -1,7 +1,7 @@
 proxies:
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: 11,12|新加坡|@ripaojiedian
+  name: 11|新加坡|@ripaojiedian
   network: tcp
   port: 443
   reality-opts:
@@ -9,9 +9,29 @@ proxies:
     short-id: d775f62d2182fd20
   server: 107.149.188.175
   servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
   tls: false
   type: vless
-  udp: true
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
+- alterId: 0
+  cipher: auto
+  name: '11|新加坡|@ripaojiedian #1'
+  network: tcp
+  port: '11371'
+  server: 91.124.168.6
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: 11|新加坡3|@ripaojiedian
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 91.124.168.7
+  servername: cloudflare.com
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
